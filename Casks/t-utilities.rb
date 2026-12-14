@@ -1,6 +1,6 @@
 cask "t-utilities" do
-  version "0.1.19"
-  sha256 "494981864d28fc2bc06951e02b80833180f8233f7751a9d07ba68a12efecb83a"
+  version "0.1.20"
+  sha256 "ecef389f9d1505dff47617e3526805db212152dfce6e88fdc7cee35a531696f9"
 
   url "https://github.com/mordol/T-Utilities/releases/download/v#{version}/T-Utilities-#{version}.zip"
   name "T-Utilities"
